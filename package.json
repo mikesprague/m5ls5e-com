@@ -34,7 +34,7 @@
   },
   "devDependencies": {
     "bulma": "1.0.4",
-    "cz-git": "1.14.0",
+    "cz-git": "1.14.1",
     "oxfmt": "0.80.0",
     "oxlint": "1.95.0",
     "vite": "8.4.0",
