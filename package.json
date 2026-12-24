@@ -37,7 +37,7 @@
     "cz-git": "1.14.1",
     "oxfmt": "0.83.0",
     "oxlint": "1.98.0",
-    "vite": "8.4.4",
+    "vite": "8.4.5",
     "wrangler": "4.176.1"
   },
   "overrides": {
